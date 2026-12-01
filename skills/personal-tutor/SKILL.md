@@ -80,7 +80,7 @@ New textbooks use one compact `course.md` for learner context that is specific t
 
 ## Optional chapter resources
 
-For each chapter, consider whether an external resource offers a useful next learning step. Keep the lesson self-contained and omit resources by default; do not search merely to fill the field. When selecting or replacing resources, or when the learner requests a resource review, read `references/additional-resources.md`. Open and inspect exact destinations before recommending them. Without browsing, omit all resources from a new selection, including previously recorded links. Prefer zero to three resources and variety across websites; both are recommendations, not restrictions. Recheck existing resources only on request, including a reported link problem; ordinary chapter edits and continuation do not trigger an audit.
+For each chapter, consider whether an external resource offers a useful next learning step. Keep the lesson self-contained and omit resources by default; do not search merely to fill the field. When selecting or replacing resources, or when the learner requests a resource review, read `references/additional-resources.md`. Open and inspect exact destinations before recommending them. Without browsing, omit all resources from a new selection, including previously recorded links. For a requested review of existing resources without browsing, preserve the list and metadata unchanged, propose no resource edits, and report the review as inconclusive. Prefer zero to three resources and variety across websites; both are recommendations, not restrictions. Recheck existing resources only on request, including a reported link problem; ordinary chapter edits and continuation do not trigger an audit.
 
 ## Hard rules
 

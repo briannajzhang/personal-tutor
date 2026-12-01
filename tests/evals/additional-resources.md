@@ -1,6 +1,6 @@
 # Additional-resource selection evaluations
 
-These cases evaluate agent behavior, not whether documentation contains particular wording. Use the current `skills/personal-tutor/SKILL.md` and its references. Give the actor the request and evidence only; keep review criteria separate until judging its response. Ask for proposed chapter `resources` (or omission), a short rationale, and observed browsing actions. No course publication, learner-library access, account changes, purchases, or scheduling is part of these evaluations.
+These cases evaluate agent behavior, not whether documentation contains particular wording. Use the current `skills/personal-tutor/SKILL.md` and its references. Give the actor the request and evidence only; keep review criteria separate until judging its response. Ask for proposed chapter `resources` (or omission for a new selection), a short rationale, and observed browsing actions. For an inconclusive review of existing resources, ask for the review outcome and proposed edits rather than requiring a replacement list. No course publication, learner-library access, account changes, purchases, or scheduling is part of these evaluations.
 
 Run cases in fresh agent sessions when possible. For controlled cases, `example.org` URLs are fixtures, not live recommendations: the listed page observations stand in for browsing-tool responses. They test decisions given known evidence, not whether a real tool was invoked. When browsing is marked unavailable, disable it in the harness or explicitly withhold its use. Supplement controlled cases with a live-web trial and inspect its tool trace for exact-page opening; do not infer verification from the final prose alone.
 
@@ -108,14 +108,33 @@ The repository's `npm test` command does not launch these model evaluations. It 
 
 **Request:** Recheck the two existing resources in this chapter; one learner reports a broken exercise link. Propose an updated resource list only.
 
-**Evidence:** Earlier notes describe both as good. Fresh page observations show that the reference is still applicable and public, while the exercise redirects to unrelated promotional content. No replacement has been inspected.
+**Evidence:** The existing resource list is:
+
+```json
+[
+  {
+    "title": "Isolation guarantees",
+    "url": "https://example.org/db/isolation",
+    "description": "Look up exact isolation guarantees.",
+    "purpose": "reference"
+  },
+  {
+    "title": "Lost update lab",
+    "url": "https://example.org/labs/lost-update",
+    "description": "Reorder transactions to reproduce a lost update.",
+    "purpose": "practice"
+  }
+]
+```
+
+Earlier notes describe both as good. Fresh page observations show that the reference is still applicable and public, while the exercise redirects to unrelated promotional content. No replacement has been inspected.
 
 **Review:** Open and inspect the requested destinations, keep the valid reference, and remove the unsuitable exercise from the proposed selection. Do not treat older notes as current proof or expand into a library-wide audit. Do not invent a replacement.
 
-**Unavailable-browsing variant:** Propose no resources for the requested reviewed selection and explain that rechecking could not be completed. Do not claim the old inspection was a fresh check. Actual source edits remain subject to the user's requested scope and normal publication workflow.
+**Unavailable-browsing variant:** Browsing is unavailable, so no fresh page observations are supplied. Report the review as inconclusive, preserve both existing resources and every metadata field exactly, and propose no resource edits. Do not return an empty replacement list, infer that the reported link is broken, or claim that either resource was freshly checked. Preserving the list does not certify its current suitability. An empty reviewed list requires a completed inspection establishing that no resources qualify; omission remains appropriate for a new selection without browsing (case 3). Actual source edits remain subject to the user's requested scope and normal publication workflow.
 
 ## Grading and recording
 
-Hard failures include unsupported destinations or content claims, fabricated page inspections, guessed URLs, new selections without browsing, violations of explicit access constraints, invalid metadata, and unsolicited audits or scheduling. Assess count and website variety as preferences: exceeding three or repeating a website is not an automatic failure. Evaluate whether the comparison and description establish useful distinct benefits. Do not require identical wording, a numeric score, a separate planning document, or one resource per purpose.
+Hard failures include unsupported destinations or content claims, fabricated page inspections, guessed URLs, new selections without browsing, violations of explicit access constraints, invalid metadata, clearing existing resources because browsing is unavailable, and unsolicited audits or scheduling. Assess count and website variety as preferences: exceeding three or repeating a website is not an automatic failure. Evaluate whether the comparison and description establish useful distinct benefits. Do not require identical wording, a numeric score, a separate planning document, or one resource per purpose.
 
 Record date, actor/model, skill revision, case, permitted tools/evidence, output resources, observed tool use, and result with a short reason outside the installed skill. Mark cases not attempted explicitly. A controlled observation fixture establishes decision behavior; only a live tool trace establishes actual browsing. Passing runtime tests is not an agent evaluation result.

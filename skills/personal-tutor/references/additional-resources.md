@@ -37,13 +37,13 @@ Use absolute HTTPS URLs without embedded credentials. Prefer stable canonical de
 
 For medical, legal, financial, safety-sensitive, or rapidly changing subjects, require current authoritative evidence applicable to the learner's context. Reject user-generated high-stakes advice and stale or inapplicable guidance. Omit a candidate when current applicability cannot be established.
 
-## 4. Without browsing, omit the selection
+## 4. Without browsing, omit new selections
 
-If browsing is unavailable, omit all resources from any new or replacement selection, including exact URLs supplied by the learner or recorded in trusted course notes. Earlier inspections, excerpts, and remembered destinations do not substitute for opening the page for this selection. Do not guess URLs or describe an unavailable page as freshly checked.
+If browsing is unavailable, omit resources from a new selection and do not add or select replacement resources, including exact URLs supplied by the learner or recorded in trusted course notes. Earlier inspections, excerpts, and remembered destinations do not substitute for opening the page for this selection. Do not guess URLs or describe an unavailable page as freshly checked.
 
 If resources were explicitly requested, briefly explain the verification limitation in the handoff. Continue the lesson when its own content is adequately supported; if necessary facts for the lesson cannot be established, narrow the claim or request the missing source instead of inventing details.
 
-This does not trigger removal of untouched links from existing chapters; the rechecking scope below still applies.
+Preserve existing resource metadata when browsing is unavailable, including during a requested review; follow the rechecking scope below.
 
 ## 5. Compare survivors with reasons
 
@@ -84,7 +84,9 @@ Author selections as chapter metadata, not resource blocks or duplicate lesson s
 
 Rechecking means opening an already recommended page again to establish whether it still works and fits. Do this only when the learner requests a resource review or reports a link problem, within the requested scope. Elapsed time, ordinary chapter edits, continuation, and opening a chapter to study do not trigger an audit. Preserve untouched existing resource metadata during unrelated edits.
 
-Adding or replacing a recommendation always requires the page inspection above; this is initial verification of that selection, not a background audit. On a requested review, inspect the scoped pages again, keep those that still qualify, and propose updates, replacements, or removals for those that do not. If browsing is unavailable for a requested new selection or review, propose no resources and explain the limitation; never claim the previous inspection was a fresh recheck. Apply authorized changes through the normal work-area and publication workflow.
+Adding or replacing a recommendation always requires the page inspection above; this is initial verification of that selection, not a background audit. On a requested review, inspect the scoped pages again, keep those that still qualify, and propose updates, replacements, or removals for those that do not. Apply authorized changes through the normal work-area and publication workflow.
+
+If browsing is unavailable for a requested review, report the review as inconclusive, preserve the existing resource list and metadata unchanged, and propose no resource edits. Do not return an empty replacement list or infer that an uninspected link is broken or unsuitable. Never claim the previous inspection was a fresh recheck. An empty reviewed list is appropriate only when a completed inspection establishes that no existing resources qualify. New selections without browsing still omit resources as described above.
 
 Do not create scheduled checks, monthly maintenance, or library-wide link reviews without a separate request. Verification establishes what was observed during authoring or review; it does not guarantee future availability.
 
