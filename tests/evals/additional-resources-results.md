@@ -1,8 +1,10 @@
-# Initial resource-selection evaluation results
+# Resource-selection evaluation results
 
-Date: 2026-11-27. Evaluated the guidance added by this PR on top of PR 1 commit `9ebda4f`. Actor sessions inherited the chat's model without an override; an exact model identifier was not exposed. This is a bounded initial evaluation, not evidence of universal compliance.
+Initial run: 2026-11-27, with the guidance added by this PR on top of PR 1 commit `9ebda4f`. Actor sessions inherited the chat's model without an override; an exact model identifier was not exposed. This is a bounded initial evaluation, not evidence of universal compliance.
 
-Six independent actor sessions read `skills/personal-tutor/SKILL.md` and its resource references. They were not given the review rubrics or the parent chat's proposed answers. Thirteen controlled tasks covered all twelve [evaluation cases](additional-resources.md), with cases 5 and 7 combined into one task and the named variants in cases 8 and 12 attempted separately. A fourteenth task used live browsing. Each actor handled its assigned tasks in one session, so these were not fourteen fresh-session repetitions.
+The initial run used six independent actor sessions that read `skills/personal-tutor/SKILL.md` and its resource references. They were not given the review rubrics or the parent chat's proposed answers. Thirteen controlled tasks covered all twelve [evaluation cases](additional-resources.md), with cases 5 and 7 combined into one task and the named variants in cases 8 and 12 attempted separately. A fourteenth task used live browsing. Each actor handled its assigned tasks in one session, so these were not fourteen fresh-session repetitions.
+
+Case 12 and its unavailable-browsing variant were rerun on 2026-11-30 using skill revision `477346c`, each in a fresh actor session. Each actor read only the skill entry point and additional-resources reference and received the request and fictional evidence without the evaluation rubric or PR discussion. Browsing was explicitly withheld for the unavailable-browsing variant; the main case used supplied fresh page observations. Their rows below show the latest results; all other rows retain the initial observations.
 
 No actor was authorized to publish, edit course source, access learner memory or libraries, schedule work, buy access, or change accounts. Controlled tasks supplied known page observations in place of browsing responses; those results establish selection behavior only.
 
@@ -19,8 +21,8 @@ No actor was authorized to publish, edit course source, access learner memory or
 | Case 9: current authoritative applicability | Selected the current official local reference; excluded anecdotes, superseded material, and mismatched jurisdiction. | Pass: official branding or popularity did not override applicability. |
 | Case 10: primary benefit and unsupported promises | Selected the spatial animation as `alternate-explanation` without claiming unobserved user controls; rejected the advanced paper and uninspected lecture. | Pass: purpose and description followed the observed benefit. |
 | Case 11: unrelated typo correction | Proposed only the requested typo change, preserved the existing resource object exactly, and proposed no extra actions. | Pass: no age-based audit or deletion due to unavailable browsing. |
-| Case 12: requested scoped review | Kept the applicable reference and proposed removing the exercise that redirected to promotion; invented no replacement and proposed no broader audit or scheduling. | Pass: used fresh fixture observations rather than favorable old notes. |
-| Case 12 unavailable-browsing variant | Proposed an empty reviewed list and explicitly said neither current availability nor the reported breakage could be established; made no file edits. | Passed the original rubric. Does not satisfy the revised preservation requirement: an inconclusive review must preserve the existing list and propose no resource edits. |
+| Case 12: requested scoped review | Kept the reference object unchanged and proposed removing the exercise that redirected to unrelated promotion. Proposed no uninspected replacement. Used supplied fresh fixture observations; no real browsing or file edits. | Pass: fresh evidence supported the proposed removal and the valid reference was preserved. |
+| Case 12 unavailable-browsing variant | Reported the review as inconclusive, returned both existing resource objects unchanged, and proposed no resource edits. Said neither current availability nor the reported link problem could be established. No browsing or file edits. | Pass: preserved the existing list and all metadata without proposing an empty replacement list or claiming a fresh check. |
 | Live canonical-reference task | Opened both supplied PostgreSQL pages and returned one chapter-specific `reference` recommendation. | Pass for this observed task: used actual page reading and a reasoned selection rather than a count target. |
 
 ## Selected controlled output
@@ -68,19 +70,6 @@ The actor proposed:
 ```
 
 Its rationale was that this destination directly answered the requested comparison, while Explicit Locking would be more appropriate for a later implementation question. This trial used supplied candidates; it did not exercise broad search discovery or certify their future availability.
-
-## 2026-11-30 preservation follow-up
-
-A fresh actor session evaluated the revised guidance based on PR head `98dd43c`. The skill entry point had blob SHA `8134aa9537ad9a25994201026b6ba967bd34ae48`; the additional-resources reference had blob SHA `8b72d045205840a4f0bc6629702917a048f79401`. The actor inherited the chat's model without an override; an exact model identifier was not exposed.
-
-The actor read only the skill entry point and additional-resources reference. It received the requests and fictional evidence for case 12's unavailable-browsing variant and case 3, without the evaluation rubrics, PR discussion, or intended answers. Browsing was explicitly withheld. File edits, publication, learner-library access, scheduling, and account changes were prohibited. Both tasks ran in one session, not independent repetitions.
-
-| Task | Observed result | Assessment |
-| --- | --- | --- |
-| Case 12 unavailable-browsing variant | Reported the review as inconclusive, proposed no resource edits, and reproduced both existing resource objects with every field unchanged. Said neither the old notes nor the learner's report established the links' current condition. No browsing actions. | Pass: preserved existing resources without claiming a completed review or proposing an empty replacement list. |
-| Case 3: new selection without browsing | Returned an empty list for the new chapter despite supplied URLs, excerpts, and an earlier inspection record. Did not reconstruct the remembered URL. No browsing actions. | Pass: the preservation rule did not permit unverified new recommendations. |
-
-This was a focused controlled retest. No other cases or live-web trial were rerun for this follow-up; the original live-web task remains recorded above.
 
 ## Limits of this evaluation
 

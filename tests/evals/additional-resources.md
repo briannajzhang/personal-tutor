@@ -131,7 +131,7 @@ Earlier notes describe both as good. Fresh page observations show that the refer
 
 **Review:** Open and inspect the requested destinations, keep the valid reference, and remove the unsuitable exercise from the proposed selection. Do not treat older notes as current proof or expand into a library-wide audit. Do not invent a replacement.
 
-**Unavailable-browsing variant:** Browsing is unavailable, so no fresh page observations are supplied. Report the review as inconclusive, preserve both existing resources and every metadata field exactly, and propose no resource edits. Do not return an empty replacement list, infer that the reported link is broken, or claim that either resource was freshly checked. Preserving the list does not certify its current suitability. An empty reviewed list requires a completed inspection establishing that no resources qualify; omission remains appropriate for a new selection without browsing (case 3). Actual source edits remain subject to the user's requested scope and normal publication workflow.
+**Unavailable-browsing variant:** Browsing is unavailable and no fresh page observations are supplied. Report the review as inconclusive, preserve both existing resource objects exactly, and propose no resource edits. Do not return an empty replacement list or claim that either link was checked or is broken. New selections without browsing still omit resources (case 3).
 
 ## Grading and recording
 
